@@ -1,0 +1,4 @@
+# Core functionality - changes here should be rare!
+/src/app.py @aioi50
+/src/backend/database.py @aioi50
+/src/static/ @aioi50
